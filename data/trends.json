@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-29",
-  "generatedAt": "2026-11-29T02:04:07.057Z",
+  "updated": "2026-11-30",
+  "generatedAt": "2026-11-30T02:43:28.276Z",
   "sources": [
     "Hacker News",
     "GitHub",
@@ -14,7 +14,7 @@
       "tracked": 4,
       "emitted": 4,
       "coverage": "4/4",
-      "updatedAt": "2026-11-29T02:04:07.057Z"
+      "updatedAt": "2026-11-30T02:43:28.276Z"
     },
     {
       "name": "GitHub",
@@ -23,7 +23,7 @@
       "tracked": 14,
       "emitted": 12,
       "coverage": "12/14",
-      "updatedAt": "2026-11-29T02:04:07.057Z"
+      "updatedAt": "2026-11-30T02:43:28.276Z"
     },
     {
       "name": "npm",
@@ -32,20 +32,20 @@
       "tracked": 15,
       "emitted": 8,
       "coverage": "8/15",
-      "updatedAt": "2026-11-29T02:04:07.057Z"
+      "updatedAt": "2026-11-30T02:43:28.276Z"
     }
   ],
   "items": [
     {
       "rank": 1,
-      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+      "title": "Audible removes download option for purchased audiobooks",
       "source": "Hacker News",
-      "category": "AI",
+      "category": "Developer tools",
       "score": 100,
-      "velocity": "353 comments",
-      "signal": "918 points",
-      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-      "summary": "HN story by abedelez with 353 comments."
+      "velocity": "554 comments",
+      "signal": "1469 points",
+      "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+      "summary": "HN story by DeepLogin with 554 comments."
     },
     {
       "rank": 2,
@@ -53,8 +53,8 @@
       "source": "GitHub",
       "category": "Agent skills",
       "score": 96,
-      "velocity": "312.5K stars",
-      "signal": "45.9K forks",
+      "velocity": "313.1K stars",
+      "signal": "46K forks",
       "url": "https://github.com/affaan-m/ECC",
       "summary": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond."
     },
@@ -64,10 +64,10 @@
       "source": "npm",
       "category": "AI",
       "score": 96,
-      "velocity": "100.1M/week",
-      "signal": "2026-11-21 to 2026-11-27",
+      "velocity": "99.5M/week",
+      "signal": "2026-11-22 to 2026-11-28",
       "url": "https://www.npmjs.com/package/%40ai-sdk%2Fprovider",
-      "summary": "100.1M downloads over the last available week."
+      "summary": "99.5M downloads over the last available week."
     },
     {
       "rank": 4,
@@ -75,8 +75,8 @@
       "source": "GitHub",
       "category": "Agent skills",
       "score": 95,
-      "velocity": "202K stars",
-      "signal": "23.6K forks",
+      "velocity": "202.4K stars",
+      "signal": "23.7K forks",
       "url": "https://github.com/anthropics/skills",
       "summary": "Public repository for Agent Skills"
     },
@@ -86,10 +86,10 @@
       "source": "npm",
       "category": "MCP",
       "score": 95,
-      "velocity": "85.3M/week",
-      "signal": "2026-11-21 to 2026-11-27",
+      "velocity": "84.6M/week",
+      "signal": "2026-11-22 to 2026-11-28",
       "url": "https://www.npmjs.com/package/%40modelcontextprotocol%2Fsdk",
-      "summary": "85.3M downloads over the last available week."
+      "summary": "84.6M downloads over the last available week."
     },
     {
       "rank": 6,
@@ -97,10 +97,10 @@
       "source": "npm",
       "category": "AI",
       "score": 94,
-      "velocity": "69.4M/week",
-      "signal": "2026-11-21 to 2026-11-27",
+      "velocity": "69M/week",
+      "signal": "2026-11-22 to 2026-11-28",
       "url": "https://www.npmjs.com/package/%40anthropic-ai%2Fsdk",
-      "summary": "69.4M downloads over the last available week."
+      "summary": "69M downloads over the last available week."
     },
     {
       "rank": 7,
@@ -108,7 +108,7 @@
       "source": "GitHub",
       "category": "Agent skills",
       "score": 93,
-      "velocity": "157.8K stars",
+      "velocity": "158K stars",
       "signal": "10.3K forks",
       "url": "https://github.com/farion1231/cc-switch",
       "summary": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io"
@@ -119,7 +119,7 @@
       "source": "GitHub",
       "category": "Agent skills",
       "score": 93,
-      "velocity": "154.6K stars",
+      "velocity": "155K stars",
       "signal": "14.9K forks",
       "url": "https://github.com/Graphify-Labs/graphify",
       "summary": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store."
@@ -130,10 +130,10 @@
       "source": "npm",
       "category": "AI",
       "score": 93,
-      "velocity": "58M/week",
-      "signal": "2026-11-21 to 2026-11-27",
+      "velocity": "57.8M/week",
+      "signal": "2026-11-22 to 2026-11-28",
       "url": "https://www.npmjs.com/package/openai",
-      "summary": "58M downloads over the last available week."
+      "summary": "57.8M downloads over the last available week."
     },
     {
       "rank": 10,
@@ -141,8 +141,8 @@
       "source": "GitHub",
       "category": "MCP",
       "score": 92,
-      "velocity": "482.3K stars",
-      "signal": "117.1K forks",
+      "velocity": "483.5K stars",
+      "signal": "117.3K forks",
       "url": "https://github.com/morluto/rea",
       "summary": "Reverse engineer anything with agents, from app behavior down to native binaries."
     },
@@ -152,7 +152,7 @@
       "source": "GitHub",
       "category": "Agent skills",
       "score": 92,
-      "velocity": "155.6K stars",
+      "velocity": "156K stars",
       "signal": "16.4K forks",
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "summary": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms."
@@ -163,10 +163,10 @@
       "source": "npm",
       "category": "AI",
       "score": 92,
-      "velocity": "43.2M/week",
-      "signal": "2026-11-21 to 2026-11-27",
+      "velocity": "42.7M/week",
+      "signal": "2026-11-22 to 2026-11-28",
       "url": "https://www.npmjs.com/package/ai",
-      "summary": "43.2M downloads over the last available week."
+      "summary": "42.7M downloads over the last available week."
     },
     {
       "rank": 13,
@@ -174,8 +174,8 @@
       "source": "GitHub",
       "category": "AI agents",
       "score": 91,
-      "velocity": "229.8K stars",
-      "signal": "31.3K forks",
+      "velocity": "230K stars",
+      "signal": "31.4K forks",
       "url": "https://github.com/anomalyco/opencode",
       "summary": "The open source coding agent."
     },
@@ -185,8 +185,8 @@
       "source": "GitHub",
       "category": "AI agents",
       "score": 90,
-      "velocity": "266.8K stars",
-      "signal": "60.6K forks",
+      "velocity": "267K stars",
+      "signal": "60.7K forks",
       "url": "https://github.com/NousResearch/hermes-agent",
       "summary": "The agent that grows with you"
     },
@@ -196,7 +196,7 @@
       "source": "GitHub",
       "category": "AI agents",
       "score": 89,
-      "velocity": "84.1K stars",
+      "velocity": "84.3K stars",
       "signal": "11.5K forks",
       "url": "https://github.com/OpenMontageInc/OpenMontage",
       "summary": "World's first open-source, agentic video production system. 12 production pipelines, 100+ tools, 700+ agent skill and production-knowledge files. Turn your AI coding assistant into a full video production studio."
@@ -207,8 +207,8 @@
       "source": "GitHub",
       "category": "AI agents",
       "score": 89,
-      "velocity": "101.2K stars",
-      "signal": "6.9K forks",
+      "velocity": "101.5K stars",
+      "signal": "7K forks",
       "url": "https://github.com/tt-a1i/archify",
       "summary": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more."
     },
@@ -218,21 +218,21 @@
       "source": "npm",
       "category": "AI",
       "score": 88,
-      "velocity": "23.3M/week",
-      "signal": "2026-11-21 to 2026-11-27",
+      "velocity": "23.2M/week",
+      "signal": "2026-11-22 to 2026-11-28",
       "url": "https://www.npmjs.com/package/%40ai-sdk%2Fopenai",
-      "summary": "23.3M downloads over the last available week."
+      "summary": "23.2M downloads over the last available week."
     },
     {
       "rank": 18,
-      "title": "Audible removes download option for purchased audiobooks",
+      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
       "source": "Hacker News",
-      "category": "Developer tools",
-      "score": 84,
-      "velocity": "434 comments",
-      "signal": "1108 points",
-      "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
-      "summary": "HN story by DeepLogin with 434 comments."
+      "category": "AI",
+      "score": 82,
+      "velocity": "297 comments",
+      "signal": "612 points",
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+      "summary": "HN story by bloopernova with 297 comments."
     },
     {
       "rank": 19,
@@ -240,10 +240,10 @@
       "source": "npm",
       "category": "Workflow automation",
       "score": 82,
-      "velocity": "6.5M/week",
-      "signal": "2026-11-21 to 2026-11-27",
+      "velocity": "6.4M/week",
+      "signal": "2026-11-22 to 2026-11-28",
       "url": "https://www.npmjs.com/package/%40temporalio%2Fclient",
-      "summary": "6.5M downloads over the last available week."
+      "summary": "6.4M downloads over the last available week."
     },
     {
       "rank": 20,
@@ -258,39 +258,17 @@
     },
     {
       "rank": 21,
-      "title": "Farewell",
-      "source": "Hacker News",
-      "category": "Developer tools",
-      "score": 78,
-      "velocity": "411 comments",
-      "signal": "1027 points",
-      "url": "https://github.com/p-e-w/heretic/issues/601",
-      "summary": "HN story by nolist_policy with 411 comments."
-    },
-    {
-      "rank": 22,
-      "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
-      "source": "Hacker News",
-      "category": "Frontend",
-      "score": 75,
-      "velocity": "156 comments",
-      "signal": "579 points",
-      "url": "https://unkernel.dev",
-      "summary": "HN story by nreece with 156 comments."
-    },
-    {
-      "rank": 23,
       "title": "langfuse",
       "source": "npm",
       "category": "AI evals",
       "score": 75,
-      "velocity": "1.9M/week",
-      "signal": "2026-11-21 to 2026-11-27",
+      "velocity": "1.8M/week",
+      "signal": "2026-11-22 to 2026-11-28",
       "url": "https://www.npmjs.com/package/langfuse",
-      "summary": "1.9M downloads over the last available week."
+      "summary": "1.8M downloads over the last available week."
     },
     {
-      "rank": 24,
+      "rank": 22,
       "title": "mastra-ai/mastra",
       "source": "GitHub",
       "category": "AI evals",
@@ -299,6 +277,28 @@
       "signal": "3.2K forks",
       "url": "https://github.com/mastra-ai/mastra",
       "summary": "Mastra is the modern TypeScript framework for AI-powered applications and agents."
+    },
+    {
+      "rank": 23,
+      "title": "Your family should have a shared two-factor authentication code",
+      "source": "Hacker News",
+      "category": "Security",
+      "score": 60,
+      "velocity": "123 comments",
+      "signal": "355 points",
+      "url": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/",
+      "summary": "HN story by robin_reala with 123 comments."
+    },
+    {
+      "rank": 24,
+      "title": "Why I can't sell you a 1 email inbox",
+      "source": "Hacker News",
+      "category": "Developer tools",
+      "score": 54,
+      "velocity": "324 comments",
+      "signal": "688 points",
+      "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+      "summary": "HN story by amaccuish with 324 comments."
     }
   ]
 }
