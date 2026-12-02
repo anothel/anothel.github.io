@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-01",
-  "generatedAt": "2026-12-01T09:56:35.610Z",
+  "updated": "2026-12-02",
+  "generatedAt": "2026-12-02T16:48:28.584Z",
   "sourceMeta": {
     "name": "npm",
     "status": "ok",
@@ -8,7 +8,7 @@
     "tracked": 24,
     "emitted": 24,
     "coverage": "24/24",
-    "updatedAt": "2026-12-01T09:56:35.610Z"
+    "updatedAt": "2026-12-02T16:48:28.584Z"
   },
   "packages": [
     {
@@ -16,9 +16,9 @@
       "name": "@ai-sdk/provider",
       "category": "AI SDK",
       "focus": "AI SDK provider interface",
-      "downloads": 99149132,
-      "downloadsLabel": "99.1M/week",
-      "period": "2026-11-23 to 2026-11-29",
+      "downloads": 97123588,
+      "downloadsLabel": "97.1M/week",
+      "period": "2026-11-25 to 2026-12-01",
       "url": "https://www.npmjs.com/package/%40ai-sdk%2Fprovider"
     },
     {
@@ -26,9 +26,9 @@
       "name": "@modelcontextprotocol/sdk",
       "category": "MCP",
       "focus": "Model Context Protocol SDK",
-      "downloads": 84471285,
-      "downloadsLabel": "84.5M/week",
-      "period": "2026-11-23 to 2026-11-29",
+      "downloads": 86816866,
+      "downloadsLabel": "86.8M/week",
+      "period": "2026-11-25 to 2026-12-01",
       "url": "https://www.npmjs.com/package/%40modelcontextprotocol%2Fsdk"
     },
     {
@@ -36,9 +36,9 @@
       "name": "@anthropic-ai/sdk",
       "category": "AI SDK",
       "focus": "Anthropic API SDK",
-      "downloads": 69055677,
-      "downloadsLabel": "69.1M/week",
-      "period": "2026-11-23 to 2026-11-29",
+      "downloads": 71467422,
+      "downloadsLabel": "71.5M/week",
+      "period": "2026-11-25 to 2026-12-01",
       "url": "https://www.npmjs.com/package/%40anthropic-ai%2Fsdk"
     },
     {
@@ -46,9 +46,9 @@
       "name": "openai",
       "category": "AI SDK",
       "focus": "OpenAI API SDK",
-      "downloads": 57764522,
-      "downloadsLabel": "57.8M/week",
-      "period": "2026-11-23 to 2026-11-29",
+      "downloads": 59976503,
+      "downloadsLabel": "60M/week",
+      "period": "2026-11-25 to 2026-12-01",
       "url": "https://www.npmjs.com/package/openai"
     },
     {
@@ -56,9 +56,9 @@
       "name": "ai",
       "category": "AI SDK",
       "focus": "Vercel AI SDK",
-      "downloads": 42498252,
-      "downloadsLabel": "42.5M/week",
-      "period": "2026-11-23 to 2026-11-29",
+      "downloads": 43244598,
+      "downloadsLabel": "43.2M/week",
+      "period": "2026-11-25 to 2026-12-01",
       "url": "https://www.npmjs.com/package/ai"
     },
     {
@@ -66,9 +66,9 @@
       "name": "@ai-sdk/openai",
       "category": "AI SDK",
       "focus": "OpenAI provider for AI SDK",
-      "downloads": 23072792,
-      "downloadsLabel": "23.1M/week",
-      "period": "2026-11-23 to 2026-11-29",
+      "downloads": 23505960,
+      "downloadsLabel": "23.5M/week",
+      "period": "2026-11-25 to 2026-12-01",
       "url": "https://www.npmjs.com/package/%40ai-sdk%2Fopenai"
     },
     {
@@ -76,9 +76,9 @@
       "name": "@langchain/core",
       "category": "AI agents",
       "focus": "LangChain core primitives",
-      "downloads": 7857662,
-      "downloadsLabel": "7.9M/week",
-      "period": "2026-11-23 to 2026-11-29",
+      "downloads": 8193016,
+      "downloadsLabel": "8.2M/week",
+      "period": "2026-11-25 to 2026-12-01",
       "url": "https://www.npmjs.com/package/%40langchain%2Fcore"
     },
     {
@@ -86,9 +86,9 @@
       "name": "@temporalio/client",
       "category": "Workflow automation",
       "focus": "Temporal workflow client",
-      "downloads": 6416822,
-      "downloadsLabel": "6.4M/week",
-      "period": "2026-11-23 to 2026-11-29",
+      "downloads": 6560524,
+      "downloadsLabel": "6.6M/week",
+      "period": "2026-11-25 to 2026-12-01",
       "url": "https://www.npmjs.com/package/%40temporalio%2Fclient"
     },
     {
@@ -96,9 +96,9 @@
       "name": "@temporalio/workflow",
       "category": "Workflow automation",
       "focus": "Temporal workflow runtime",
-      "downloads": 5924305,
-      "downloadsLabel": "5.9M/week",
-      "period": "2026-11-23 to 2026-11-29",
+      "downloads": 6044908,
+      "downloadsLabel": "6M/week",
+      "period": "2026-11-25 to 2026-12-01",
       "url": "https://www.npmjs.com/package/%40temporalio%2Fworkflow"
     },
     {
@@ -106,9 +106,9 @@
       "name": "langchain",
       "category": "AI agents",
       "focus": "LLM and agent orchestration",
-      "downloads": 3617657,
-      "downloadsLabel": "3.6M/week",
-      "period": "2026-11-23 to 2026-11-29",
+      "downloads": 3779660,
+      "downloadsLabel": "3.8M/week",
+      "period": "2026-11-25 to 2026-12-01",
       "url": "https://www.npmjs.com/package/langchain"
     },
     {
@@ -116,9 +116,9 @@
       "name": "opencode-ai",
       "category": "AI agents",
       "focus": "OpenCode terminal agent package",
-      "downloads": 3524955,
-      "downloadsLabel": "3.5M/week",
-      "period": "2026-11-23 to 2026-11-29",
+      "downloads": 3442788,
+      "downloadsLabel": "3.4M/week",
+      "period": "2026-11-25 to 2026-12-01",
       "url": "https://www.npmjs.com/package/opencode-ai"
     },
     {
@@ -126,9 +126,9 @@
       "name": "inngest",
       "category": "Workflow automation",
       "focus": "durable workflow runtime",
-      "downloads": 3040863,
-      "downloadsLabel": "3M/week",
-      "period": "2026-11-23 to 2026-11-29",
+      "downloads": 3168584,
+      "downloadsLabel": "3.2M/week",
+      "period": "2026-11-25 to 2026-12-01",
       "url": "https://www.npmjs.com/package/inngest"
     },
     {
@@ -136,9 +136,9 @@
       "name": "@openai/agents",
       "category": "AI agents",
       "focus": "OpenAI Agents SDK for JavaScript",
-      "downloads": 2060368,
-      "downloadsLabel": "2.1M/week",
-      "period": "2026-11-23 to 2026-11-29",
+      "downloads": 2229647,
+      "downloadsLabel": "2.2M/week",
+      "period": "2026-11-25 to 2026-12-01",
       "url": "https://www.npmjs.com/package/%40openai%2Fagents"
     },
     {
@@ -146,9 +146,9 @@
       "name": "braintrust",
       "category": "AI evals",
       "focus": "AI evals and observability",
-      "downloads": 2028082,
+      "downloads": 2029405,
       "downloadsLabel": "2M/week",
-      "period": "2026-11-23 to 2026-11-29",
+      "period": "2026-11-25 to 2026-12-01",
       "url": "https://www.npmjs.com/package/braintrust"
     },
     {
@@ -156,9 +156,9 @@
       "name": "langfuse",
       "category": "AI evals",
       "focus": "LLM observability and evals",
-      "downloads": 1796269,
-      "downloadsLabel": "1.8M/week",
-      "period": "2026-11-23 to 2026-11-29",
+      "downloads": 1722949,
+      "downloadsLabel": "1.7M/week",
+      "period": "2026-11-25 to 2026-12-01",
       "url": "https://www.npmjs.com/package/langfuse"
     },
     {
@@ -166,9 +166,9 @@
       "name": "@trigger.dev/sdk",
       "category": "Workflow automation",
       "focus": "durable workflow SDK",
-      "downloads": 1512162,
+      "downloads": 1475476,
       "downloadsLabel": "1.5M/week",
-      "period": "2026-11-23 to 2026-11-29",
+      "period": "2026-11-25 to 2026-12-01",
       "url": "https://www.npmjs.com/package/%40trigger.dev%2Fsdk"
     },
     {
@@ -176,9 +176,9 @@
       "name": "@modelcontextprotocol/server-filesystem",
       "category": "MCP",
       "focus": "MCP filesystem server",
-      "downloads": 1177031,
-      "downloadsLabel": "1.2M/week",
-      "period": "2026-11-23 to 2026-11-29",
+      "downloads": 1292083,
+      "downloadsLabel": "1.3M/week",
+      "period": "2026-11-25 to 2026-12-01",
       "url": "https://www.npmjs.com/package/%40modelcontextprotocol%2Fserver-filesystem"
     },
     {
@@ -186,9 +186,9 @@
       "name": "mastra",
       "category": "AI agents",
       "focus": "TypeScript agent framework",
-      "downloads": 1139717,
-      "downloadsLabel": "1.1M/week",
-      "period": "2026-11-23 to 2026-11-29",
+      "downloads": 1204779,
+      "downloadsLabel": "1.2M/week",
+      "period": "2026-11-25 to 2026-12-01",
       "url": "https://www.npmjs.com/package/mastra"
     },
     {
@@ -196,9 +196,9 @@
       "name": "promptfoo",
       "category": "AI evals",
       "focus": "LLM evals and prompt testing",
-      "downloads": 1038435,
-      "downloadsLabel": "1M/week",
-      "period": "2026-11-23 to 2026-11-29",
+      "downloads": 1066012,
+      "downloadsLabel": "1.1M/week",
+      "period": "2026-11-25 to 2026-12-01",
       "url": "https://www.npmjs.com/package/promptfoo"
     },
     {
@@ -206,9 +206,9 @@
       "name": "fastmcp",
       "category": "MCP",
       "focus": "MCP server framework",
-      "downloads": 681430,
-      "downloadsLabel": "681.4K/week",
-      "period": "2026-11-23 to 2026-11-29",
+      "downloads": 694607,
+      "downloadsLabel": "694.6K/week",
+      "period": "2026-11-25 to 2026-12-01",
       "url": "https://www.npmjs.com/package/fastmcp"
     },
     {
@@ -216,9 +216,9 @@
       "name": "autoevals",
       "category": "AI evals",
       "focus": "AI eval scoring helpers",
-      "downloads": 511525,
-      "downloadsLabel": "511.5K/week",
-      "period": "2026-11-23 to 2026-11-29",
+      "downloads": 515904,
+      "downloadsLabel": "515.9K/week",
+      "period": "2026-11-25 to 2026-12-01",
       "url": "https://www.npmjs.com/package/autoevals"
     },
     {
@@ -226,9 +226,9 @@
       "name": "evalite",
       "category": "AI evals",
       "focus": "LLM evaluation toolkit",
-      "downloads": 444121,
-      "downloadsLabel": "444.1K/week",
-      "period": "2026-11-23 to 2026-11-29",
+      "downloads": 445234,
+      "downloadsLabel": "445.2K/week",
+      "period": "2026-11-25 to 2026-12-01",
       "url": "https://www.npmjs.com/package/evalite"
     },
     {
@@ -236,9 +236,9 @@
       "name": "@modelcontextprotocol/server-github",
       "category": "MCP",
       "focus": "MCP GitHub server",
-      "downloads": 86627,
-      "downloadsLabel": "86.6K/week",
-      "period": "2026-11-23 to 2026-11-29",
+      "downloads": 92567,
+      "downloadsLabel": "92.6K/week",
+      "period": "2026-11-25 to 2026-12-01",
       "url": "https://www.npmjs.com/package/%40modelcontextprotocol%2Fserver-github"
     },
     {
@@ -246,9 +246,9 @@
       "name": "mcp-agent",
       "category": "MCP",
       "focus": "MCP agent helper package",
-      "downloads": 10,
-      "downloadsLabel": "10/week",
-      "period": "2026-11-23 to 2026-11-29",
+      "downloads": 6,
+      "downloadsLabel": "6/week",
+      "period": "2026-11-25 to 2026-12-01",
       "url": "https://www.npmjs.com/package/mcp-agent"
     }
   ]
