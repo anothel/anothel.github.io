@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-03",
-  "generatedAt": "2026-12-03T20:59:30.036Z",
+  "updated": "2026-12-04",
+  "generatedAt": "2026-12-04T10:39:35.540Z",
   "sources": [
     "Hacker News",
     "GitHub",
@@ -14,7 +14,7 @@
       "tracked": 4,
       "emitted": 4,
       "coverage": "4/4",
-      "updatedAt": "2026-12-03T20:59:30.036Z"
+      "updatedAt": "2026-12-04T10:39:35.540Z"
     },
     {
       "name": "GitHub",
@@ -23,7 +23,7 @@
       "tracked": 14,
       "emitted": 12,
       "coverage": "12/14",
-      "updatedAt": "2026-12-03T20:59:30.036Z"
+      "updatedAt": "2026-12-04T10:39:35.540Z"
     },
     {
       "name": "npm",
@@ -32,42 +32,42 @@
       "tracked": 15,
       "emitted": 8,
       "coverage": "8/15",
-      "updatedAt": "2026-12-03T20:59:30.036Z"
+      "updatedAt": "2026-12-04T10:39:35.540Z"
     }
   ],
   "items": [
     {
       "rank": 1,
+      "title": "I wish wed stop talking about how were going to cure cancer",
+      "source": "Hacker News",
+      "category": "Developer tools",
+      "score": 100,
+      "velocity": "804 comments",
+      "signal": "1270 points",
+      "url": "https://www.science.org/content/blog-post/stop-it-just-stop-it",
+      "summary": "HN story by surprisetalk with 804 comments."
+    },
+    {
+      "rank": 2,
       "title": "NSA advises immediate transition to post-quantum cryptography",
       "source": "Hacker News",
       "category": "Developer tools",
       "score": 100,
-      "velocity": "1266 comments",
-      "signal": "2688 points",
+      "velocity": "1288 comments",
+      "signal": "2736 points",
       "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
-      "summary": "HN story by intunderflow with 1266 comments."
+      "summary": "HN story by intunderflow with 1288 comments."
     },
     {
-      "rank": 2,
+      "rank": 3,
       "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
       "source": "Hacker News",
       "category": "AI",
       "score": 100,
-      "velocity": "221 comments",
-      "signal": "977 points",
+      "velocity": "231 comments",
+      "signal": "988 points",
       "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-      "summary": "HN story by cpach with 221 comments."
-    },
-    {
-      "rank": 3,
-      "title": "I wish wed stop talking about how were going to cure cancer",
-      "source": "Hacker News",
-      "category": "Developer tools",
-      "score": 97,
-      "velocity": "699 comments",
-      "signal": "1179 points",
-      "url": "https://www.science.org/content/blog-post/stop-it-just-stop-it",
-      "summary": "HN story by surprisetalk with 699 comments."
+      "summary": "HN story by cpach with 231 comments."
     },
     {
       "rank": 4,
@@ -75,7 +75,7 @@
       "source": "GitHub",
       "category": "Agent skills",
       "score": 96,
-      "velocity": "315.8K stars",
+      "velocity": "316.2K stars",
       "signal": "46.3K forks",
       "url": "https://github.com/affaan-m/ECC",
       "summary": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond."
@@ -97,7 +97,7 @@
       "source": "GitHub",
       "category": "Agent skills",
       "score": 95,
-      "velocity": "204K stars",
+      "velocity": "204.2K stars",
       "signal": "23.9K forks",
       "url": "https://github.com/anthropics/skills",
       "summary": "Public repository for Agent Skills"
@@ -130,7 +130,7 @@
       "source": "GitHub",
       "category": "Agent skills",
       "score": 93,
-      "velocity": "159K stars",
+      "velocity": "159.1K stars",
       "signal": "10.4K forks",
       "url": "https://github.com/farion1231/cc-switch",
       "summary": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io"
@@ -141,7 +141,7 @@
       "source": "GitHub",
       "category": "Agent skills",
       "score": 93,
-      "velocity": "156.7K stars",
+      "velocity": "156.9K stars",
       "signal": "15.1K forks",
       "url": "https://github.com/Graphify-Labs/graphify",
       "summary": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store."
@@ -163,8 +163,8 @@
       "source": "GitHub",
       "category": "MCP",
       "score": 92,
-      "velocity": "488.4K stars",
-      "signal": "118.1K forks",
+      "velocity": "489K stars",
+      "signal": "118.2K forks",
       "url": "https://github.com/morluto/rea",
       "summary": "Reverse engineer anything with agents, from app behavior down to native binaries."
     },
@@ -174,7 +174,7 @@
       "source": "GitHub",
       "category": "Agent skills",
       "score": 92,
-      "velocity": "158.1K stars",
+      "velocity": "158.5K stars",
       "signal": "16.7K forks",
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "summary": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms."
@@ -196,8 +196,8 @@
       "source": "GitHub",
       "category": "AI agents",
       "score": 91,
-      "velocity": "230.9K stars",
-      "signal": "31.5K forks",
+      "velocity": "231K stars",
+      "signal": "31.6K forks",
       "url": "https://github.com/anomalyco/opencode",
       "summary": "The open source coding agent."
     },
@@ -207,7 +207,7 @@
       "source": "GitHub",
       "category": "AI agents",
       "score": 90,
-      "velocity": "268.1K stars",
+      "velocity": "268.2K stars",
       "signal": "61.1K forks",
       "url": "https://github.com/NousResearch/hermes-agent",
       "summary": "The agent that grows with you"
@@ -218,7 +218,7 @@
       "source": "GitHub",
       "category": "AI agents",
       "score": 89,
-      "velocity": "143.4K stars",
+      "velocity": "142.5K stars",
       "signal": "21.2K forks",
       "url": "https://github.com/garrytan/gstack",
       "summary": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents."
@@ -229,7 +229,7 @@
       "source": "GitHub",
       "category": "AI agents",
       "score": 89,
-      "velocity": "85.3K stars",
+      "velocity": "85.5K stars",
       "signal": "11.7K forks",
       "url": "https://github.com/OpenMontageInc/OpenMontage",
       "summary": "World's first open-source, agentic video production system. 12 production pipelines, 100+ tools, 700+ agent skill and production-knowledge files. Turn your AI coding assistant into a full video production studio."
@@ -247,6 +247,17 @@
     },
     {
       "rank": 20,
+      "title": "I quit big tech to build with AI",
+      "source": "Hacker News",
+      "category": "AI",
+      "score": 82,
+      "velocity": "294 comments",
+      "signal": "609 points",
+      "url": "https://drawsolve.com/blog/building-with-ai",
+      "summary": "HN story by James_Stryker_D with 294 comments."
+    },
+    {
+      "rank": 21,
       "title": "@temporalio/client",
       "source": "npm",
       "category": "Workflow automation",
@@ -257,24 +268,13 @@
       "summary": "6.7M downloads over the last available week."
     },
     {
-      "rank": 21,
-      "title": "What to Make of the NSA Advisory",
-      "source": "Hacker News",
-      "category": "Developer tools",
-      "score": 80,
-      "velocity": "316 comments",
-      "signal": "1106 points",
-      "url": "https://words.filippo.io/nsa-advisory/",
-      "summary": "HN story by jvdheyden with 316 comments."
-    },
-    {
       "rank": 22,
       "title": "langgenius/dify",
       "source": "GitHub",
       "category": "Workflow automation",
       "score": 79,
       "velocity": "162.4K stars",
-      "signal": "25.6K forks",
+      "signal": "25.7K forks",
       "url": "https://github.com/langgenius/dify",
       "summary": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack."
     },
