@@ -46,7 +46,7 @@ Common optional fields:
 - `data/signal-policy.json` owns baseline titles, baseline penalty, and intent threshold.
 - Broad baseline tooling should not outrank specific agent-workflow signals by popularity alone.
 - Shared normalization caps matching broad baseline packages, repos, repo short names, and npm trends before Today or Explore rank them.
-- Priority ranking places the five core workflow categories (MCP, Agent skills, AI evals, Workflow automation, AI agents) ahead of general signals, then sorts by score within each tier. Other categories remain available in Explore and its filters; observed metrics and scores are unchanged.
+- Global Explore priority ranking places the five core workflow categories (MCP, Agent skills, AI evals, Workflow automation, AI agents) ahead of general signals, then sorts by score within each tier. Focused Explore, topic lenses, and individual topic pages instead rank by score without the global category tier. Module and category sort modes retain score order within each group. Other categories remain available; observed metrics and scores are unchanged.
 - Within each tier, priority ranking breaks saturated score ties by source family and source rank before title, so checked-in trend order is not displaced by alphabetic package names.
 - Today and Explore may present different views, but they must share the same checked-in scoring policy.
 

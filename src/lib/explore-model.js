@@ -70,7 +70,7 @@ export function dataModeText(sourceMeta, updated = "", today) {
 
 export function buildTopicLenses(items, pinnedTopics = new Set()) {
     const lenses = focusDefinitions.map((definition) => {
-        const matches = sortItems(items.filter((item) => focusMatches(item, definition.focus)), "priority");
+        const matches = sortItems(items.filter((item) => focusMatches(item, definition.focus)), "priority", new Set(), { focused: true });
         return {
             focus: definition.focus,
             label: definition.label,

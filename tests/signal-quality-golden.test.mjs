@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { createRequire } from "node:module";
 
-import { comparePriority, normalizeExploreData } from "../src/lib/explore-domain.js";
+import { comparePriority, normalizeExploreData, visibleItems } from "../src/lib/explore-domain.js";
 import { buildTodayBrief } from "../scripts/update-today.mjs";
 
 const require = createRequire(import.meta.url);
@@ -184,7 +184,7 @@ test("shared signal normalization caps broad repo short names", () => {
     assert.ok(byTitle["facebook/react"].score <= 76);
 });
 
- test("priority keeps core workflow topics ahead of popular general news in both normalizers", () => {
+test("priority keeps core workflow topics ahead of popular general news in both normalizers", () => {
     const sources = { trends: { items: [
         { title: "General technology headline", category: "Developer tools", source: "Hacker News", score: 100, url: "https://example.com/news" },
         { title: "MCP server", category: "MCP", source: "GitHub", score: 80, url: "https://example.com/mcp" },
@@ -196,4 +196,15 @@ test("shared signal normalization caps broad repo short names", () => {
     assert.deepEqual(native.map(item => item.title), legacy.map(item => item.title));
     assert.equal(legacy.length, 3);
     assert.equal(legacy[1].score, 100);
+});
+
+test("focused Explore preserves topic score order instead of the global discovery tier", () => {
+    const items = normalizeExploreData({ trends: { items: [
+        { title: "Model training guide", category: "AI engineering", source: "Hacker News", score: 100, url: "https://example.com/training" },
+        { title: "Model training with MCP", category: "MCP", source: "GitHub", score: 80, url: "https://example.com/mcp-training" }
+    ] } });
+    const filters = { focus: "all", module: "all", category: "all", query: "", sort: "priority" };
+    assert.equal(visibleItems(items, filters)[0].title, "Model training with MCP");
+    assert.deepEqual(visibleItems(items, { ...filters, focus: "AI engineering" }).map(item => item.title),
+        ["Model training guide", "Model training with MCP"]);
 });
