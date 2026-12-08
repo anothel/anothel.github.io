@@ -7,7 +7,7 @@ export function topicItems(dataByModule, topic, options = {}) {
     return sortItems(
         normalizeExploreData(dataByModule, { signalPolicy: options.signalPolicy })
             .filter((item) => taxonomy.matchesTopic(item, topic)),
-        "priority"
+        "priority", new Set(), { focused: true }
     );
 }
 
@@ -29,7 +29,7 @@ export function sourceMix(items) {
 
 export function topicSupportingSignals(items) {
     const seen = new Set();
-    return sortItems(items)
+    return sortItems(items, "priority", new Set(), { focused: true })
         .filter((item) => {
             const href = safeExternalUrl(item.url);
             if (href === "#" || seen.has(href)) return false;

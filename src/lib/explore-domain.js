@@ -82,7 +82,15 @@ function rankValue(item) {
     return Number.isFinite(rank) && rank > 0 ? rank : Number.MAX_SAFE_INTEGER;
 }
 
+const primaryTopics = new Set(["MCP", "Agent skills", "AI evals", "Workflow automation", "AI agents"]);
+
+// Global discovery prioritizes core workflow topics; focused views rank by score.
 export function comparePriority(a, b) {
+    return Number(primaryTopics.has(b?.category)) - Number(primaryTopics.has(a?.category))
+        || compareScorePriority(a, b);
+}
+
+export function compareScorePriority(a, b) {
     const modulePriority = { Trends: 0, Repos: 1, Links: 2, Packages: 3 };
     return Number(b?.score || 0) - Number(a?.score || 0)
         || (modulePriority[a?.module] ?? 4) - (modulePriority[b?.module] ?? 4)
@@ -217,17 +225,19 @@ export function savedIdForItem(item, savedIds = new Set()) {
     return [item.id, ...(item.legacyIds || [])].find((id) => savedIds.has(id)) || "";
 }
 
-export function sortItems(items, sort = "priority", savedIds = new Set()) {
+export function sortItems(items, sort = "priority", savedIds = new Set(), { focused = false } = {}) {
+    const compare = focused ? compareScorePriority : comparePriority;
     return [...items].sort((a, b) => {
-        if (sort === "saved") return Number(Boolean(savedIdForItem(b, savedIds))) - Number(Boolean(savedIdForItem(a, savedIds))) || comparePriority(a, b);
-        if (sort === "module") return a.module.localeCompare(b.module) || comparePriority(a, b);
-        if (sort === "category") return a.category.localeCompare(b.category) || comparePriority(a, b);
-        return comparePriority(a, b);
+        if (sort === "saved") return Number(Boolean(savedIdForItem(b, savedIds))) - Number(Boolean(savedIdForItem(a, savedIds))) || compare(a, b);
+        if (sort === "module") return a.module.localeCompare(b.module) || compareScorePriority(a, b);
+        if (sort === "category") return a.category.localeCompare(b.category) || compareScorePriority(a, b);
+        return compare(a, b);
     });
 }
 
 export function visibleItems(items, filters, savedIds = new Set()) {
-    return sortItems(filterItems(items, filters), filters.sort, savedIds);
+    const focused = Boolean(filters.focus && filters.focus !== "all");
+    return sortItems(filterItems(items, filters), filters.sort, savedIds, { focused });
 }
 
 export function availableSearch(search, items = []) {

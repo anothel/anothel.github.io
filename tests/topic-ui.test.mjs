@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
 
-import { normalizeExploreData, sortItems } from "../src/lib/explore-domain.js";
+import { compareScorePriority, normalizeExploreData, visibleItems } from "../src/lib/explore-domain.js";
 import {
     buildTopicPageModel,
     relatedTopicLinks,
@@ -97,7 +97,9 @@ test("topic matching preserves every pattern and requires-pattern rule", () => {
 test("topic items reuse Explore normalization, canonical ids, dedupe, and priority ranking", () => {
     const normalized = normalizeExploreData(data, { signalPolicy });
     for (const topic of topicPageLabels) {
-        const expected = sortItems(normalized.filter((item) => taxonomy.matchesTopic(item, topic)), "priority");
+        const expected = normalized.filter((item) => taxonomy.matchesTopic(item, topic)).sort(compareScorePriority);
+        const focusedExplore = visibleItems(normalized, { focus: topic, module: "all", category: "all", query: "", sort: "priority" });
+        assert.deepEqual(focusedExplore.map(({ id }) => id), expected.map(({ id }) => id), `${topic} focused Explore order`);
         const actual = topicItems(data, topic, { signalPolicy });
         assert.deepEqual(actual.map(({ id }) => id), expected.map(({ id }) => id), topic);
         assert.equal(new Set(actual.map(({ id }) => id)).size, actual.length, `${topic} canonical ids`);

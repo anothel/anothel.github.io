@@ -138,8 +138,11 @@
         }[item?.module] ?? 4;
     }
 
+    const primaryTopics = new Set(["MCP", "Agent skills", "AI evals", "Workflow automation", "AI agents"]);
+
     function compareSignalPriority(a, b) {
-        return Number(b?.score || 0) - Number(a?.score || 0)
+        return Number(primaryTopics.has(b?.category)) - Number(primaryTopics.has(a?.category))
+            || Number(b?.score || 0) - Number(a?.score || 0)
             || modulePriority(a) - modulePriority(b)
             || rankValue(a) - rankValue(b)
             || String(a?.title || "").localeCompare(String(b?.title || ""));
