@@ -3,6 +3,7 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { createRequire } from "node:module";
 
+import { comparePriority, normalizeExploreData } from "../src/lib/explore-domain.js";
 import { buildTodayBrief } from "../scripts/update-today.mjs";
 
 const require = createRequire(import.meta.url);
@@ -181,4 +182,18 @@ test("shared signal normalization caps broad repo short names", () => {
 
     assert.equal(sorted[0].title, "openai/codex");
     assert.ok(byTitle["facebook/react"].score <= 76);
+});
+
+ test("priority keeps core workflow topics ahead of popular general news in both normalizers", () => {
+    const sources = { trends: { items: [
+        { title: "General technology headline", category: "Developer tools", source: "Hacker News", score: 100, url: "https://example.com/news" },
+        { title: "MCP server", category: "MCP", source: "GitHub", score: 80, url: "https://example.com/mcp" },
+        { title: "General AI headline", category: "AI", source: "Hacker News", score: 100, url: "https://example.com/ai" }
+    ] } };
+    const legacy = signalSchema.normalizeSignalData(sources).sort(signalSchema.compareSignalPriority);
+    const native = normalizeExploreData(sources).sort(comparePriority);
+    assert.equal(legacy[0].title, "MCP server");
+    assert.deepEqual(native.map(item => item.title), legacy.map(item => item.title));
+    assert.equal(legacy.length, 3);
+    assert.equal(legacy[1].score, 100);
 });

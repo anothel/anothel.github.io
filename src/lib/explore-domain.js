@@ -82,9 +82,12 @@ function rankValue(item) {
     return Number.isFinite(rank) && rank > 0 ? rank : Number.MAX_SAFE_INTEGER;
 }
 
+const primaryTopics = new Set(["MCP", "Agent skills", "AI evals", "Workflow automation", "AI agents"]);
+
 export function comparePriority(a, b) {
     const modulePriority = { Trends: 0, Repos: 1, Links: 2, Packages: 3 };
-    return Number(b?.score || 0) - Number(a?.score || 0)
+    return Number(primaryTopics.has(b?.category)) - Number(primaryTopics.has(a?.category))
+        || Number(b?.score || 0) - Number(a?.score || 0)
         || (modulePriority[a?.module] ?? 4) - (modulePriority[b?.module] ?? 4)
         || rankValue(a) - rankValue(b)
         || String(a?.title || "").localeCompare(String(b?.title || ""));
