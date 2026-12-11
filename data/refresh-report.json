@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-10T09:34:38.720Z",
-  "manifestUpdated": "2026-12-10",
+  "generatedAt": "2026-12-11T10:54:53.464Z",
+  "manifestUpdated": "2026-12-11",
   "runContext": {
     "reason": "",
     "eventName": "schedule",
-    "runId": "48515884990",
+    "runId": "48768101694",
     "refName": "main"
   },
   "changedModules": [
@@ -12,25 +12,25 @@
       "id": "trends",
       "title": "Tech trends",
       "count": 24,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     {
       "id": "packages",
       "title": "Package watchlist",
       "count": 24,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     {
       "id": "repos",
       "title": "Repo watchlist",
       "count": 30,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     {
       "id": "links",
       "title": "Reference shelf",
       "count": 29,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     }
   ],
   "modules": [
@@ -39,7 +39,7 @@
       "title": "Tech trends",
       "status": "ok",
       "count": 24,
-      "updated": "2026-12-10",
+      "updated": "2026-12-11",
       "changed": true,
       "sources": [
         {
@@ -47,7 +47,7 @@
           "source": "Hacker News",
           "status": "ok",
           "count": 4,
-          "updatedAt": "2026-12-10T09:34:36.951Z",
+          "updatedAt": "2026-12-11T10:54:51.620Z",
           "coverage": "4/4",
           "fallbackUsed": false,
           "staleButSafe": false,
@@ -63,7 +63,7 @@
           "source": "GitHub",
           "status": "ok",
           "count": 12,
-          "updatedAt": "2026-12-10T09:34:36.951Z",
+          "updatedAt": "2026-12-11T10:54:51.620Z",
           "coverage": "12/14",
           "fallbackUsed": false,
           "staleButSafe": false,
@@ -79,7 +79,7 @@
           "source": "npm",
           "status": "ok",
           "count": 8,
-          "updatedAt": "2026-12-10T09:34:36.951Z",
+          "updatedAt": "2026-12-11T10:54:51.620Z",
           "coverage": "8/15",
           "fallbackUsed": false,
           "staleButSafe": false,
@@ -97,7 +97,7 @@
       "title": "Package watchlist",
       "status": "ok",
       "count": 24,
-      "updated": "2026-12-10",
+      "updated": "2026-12-11",
       "changed": true,
       "sources": [
         {
@@ -105,7 +105,7 @@
           "source": "npm",
           "status": "ok",
           "count": 24,
-          "updatedAt": "2026-12-10T09:34:36.979Z",
+          "updatedAt": "2026-12-11T10:54:51.649Z",
           "coverage": "24/24",
           "fallbackUsed": false,
           "staleButSafe": false,
@@ -123,7 +123,7 @@
       "title": "Repo watchlist",
       "status": "ok",
       "count": 30,
-      "updated": "2026-12-10",
+      "updated": "2026-12-11",
       "changed": true,
       "sources": [
         {
@@ -131,7 +131,7 @@
           "source": "GitHub",
           "status": "ok",
           "count": 30,
-          "updatedAt": "2026-12-10T09:34:37.941Z",
+          "updatedAt": "2026-12-11T10:54:52.794Z",
           "coverage": "30/30",
           "fallbackUsed": false,
           "staleButSafe": false,
@@ -149,7 +149,7 @@
       "title": "Reference shelf",
       "status": "ok",
       "count": 29,
-      "updated": "2026-12-10",
+      "updated": "2026-12-11",
       "changed": true,
       "sources": [
         {
