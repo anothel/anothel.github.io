@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-11",
-  "generatedAt": "2026-12-11T10:54:51.620Z",
+  "updated": "2026-12-12",
+  "generatedAt": "2026-12-12T11:04:14.234Z",
   "sources": [
     "Hacker News",
     "GitHub",
@@ -14,7 +14,7 @@
       "tracked": 4,
       "emitted": 4,
       "coverage": "4/4",
-      "updatedAt": "2026-12-11T10:54:51.620Z"
+      "updatedAt": "2026-12-12T11:04:14.234Z"
     },
     {
       "name": "GitHub",
@@ -23,7 +23,7 @@
       "tracked": 14,
       "emitted": 12,
       "coverage": "12/14",
-      "updatedAt": "2026-12-11T10:54:51.620Z"
+      "updatedAt": "2026-12-12T11:04:14.234Z"
     },
     {
       "name": "npm",
@@ -32,273 +32,273 @@
       "tracked": 15,
       "emitted": 8,
       "coverage": "8/15",
-      "updatedAt": "2026-12-11T10:54:51.620Z"
+      "updatedAt": "2026-12-12T11:04:14.234Z"
     }
   ],
   "items": [
     {
       "rank": 1,
+      "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+      "source": "Hacker News",
+      "category": "Developer tools",
+      "score": 100,
+      "velocity": "961 comments",
+      "signal": "1993 points",
+      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+      "summary": "HN story by theorchid with 961 comments."
+    },
+    {
+      "rank": 2,
+      "title": "GPT-6.3 Astra",
+      "source": "Hacker News",
+      "category": "AI",
+      "score": 100,
+      "velocity": "799 comments",
+      "signal": "1472 points",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "summary": "HN story by sfkgtbor with 799 comments."
+    },
+    {
+      "rank": 3,
+      "title": "Is your son an open source AI hacker?",
+      "source": "Hacker News",
+      "category": "AI",
+      "score": 100,
+      "velocity": "196 comments",
+      "signal": "1122 points",
+      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+      "summary": "HN story by lxe with 196 comments."
+    },
+    {
+      "rank": 4,
+      "title": "OpenFace A permanent archive for open-source AI models",
+      "source": "Hacker News",
+      "category": "AI",
+      "score": 100,
+      "velocity": "184 comments",
+      "signal": "957 points",
+      "url": "https://openface.co/",
+      "summary": "HN story by RachelF with 184 comments."
+    },
+    {
+      "rank": 5,
       "title": "affaan-m/ECC",
       "source": "GitHub",
       "category": "Agent skills",
       "score": 96,
-      "velocity": "321.1K stars",
-      "signal": "47K forks",
+      "velocity": "321.5K stars",
+      "signal": "47.1K forks",
       "url": "https://github.com/affaan-m/ECC",
       "summary": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond."
     },
     {
-      "rank": 2,
-      "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
-      "source": "Hacker News",
-      "category": "Developer tools",
-      "score": 96,
-      "velocity": "704 comments",
-      "signal": "1154 points",
-      "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
-      "summary": "HN story by janee with 704 comments."
-    },
-    {
-      "rank": 3,
+      "rank": 6,
       "title": "@ai-sdk/provider",
       "source": "npm",
       "category": "AI",
       "score": 96,
-      "velocity": "98.7M/week",
-      "signal": "2026-12-03 to 2026-12-09",
+      "velocity": "97.3M/week",
+      "signal": "2026-12-05 to 2026-12-11",
       "url": "https://www.npmjs.com/package/%40ai-sdk%2Fprovider",
-      "summary": "98.7M downloads over the last available week."
+      "summary": "97.3M downloads over the last available week."
     },
     {
-      "rank": 4,
+      "rank": 7,
       "title": "@modelcontextprotocol/sdk",
       "source": "npm",
       "category": "MCP",
       "score": 96,
-      "velocity": "100.4M/week",
-      "signal": "2026-12-03 to 2026-12-09",
+      "velocity": "101.1M/week",
+      "signal": "2026-12-05 to 2026-12-11",
       "url": "https://www.npmjs.com/package/%40modelcontextprotocol%2Fsdk",
-      "summary": "100.4M downloads over the last available week."
+      "summary": "101.1M downloads over the last available week."
     },
     {
-      "rank": 5,
+      "rank": 8,
       "title": "anthropics/skills",
       "source": "GitHub",
       "category": "Agent skills",
       "score": 95,
-      "velocity": "206.9K stars",
-      "signal": "24.2K forks",
+      "velocity": "207.2K stars",
+      "signal": "24.3K forks",
       "url": "https://github.com/anthropics/skills",
       "summary": "Public repository for Agent Skills"
     },
     {
-      "rank": 6,
+      "rank": 9,
       "title": "@anthropic-ai/sdk",
       "source": "npm",
       "category": "AI",
       "score": 95,
-      "velocity": "82.6M/week",
-      "signal": "2026-12-03 to 2026-12-09",
+      "velocity": "83.9M/week",
+      "signal": "2026-12-05 to 2026-12-11",
       "url": "https://www.npmjs.com/package/%40anthropic-ai%2Fsdk",
-      "summary": "82.6M downloads over the last available week."
+      "summary": "83.9M downloads over the last available week."
     },
     {
-      "rank": 7,
+      "rank": 10,
       "title": "openai",
       "source": "npm",
       "category": "AI",
       "score": 94,
-      "velocity": "69M/week",
-      "signal": "2026-12-03 to 2026-12-09",
+      "velocity": "69.1M/week",
+      "signal": "2026-12-05 to 2026-12-11",
       "url": "https://www.npmjs.com/package/openai",
-      "summary": "69M downloads over the last available week."
+      "summary": "69.1M downloads over the last available week."
     },
     {
-      "rank": 8,
+      "rank": 11,
       "title": "farion1231/cc-switch",
       "source": "GitHub",
       "category": "Agent skills",
       "score": 93,
-      "velocity": "160.5K stars",
-      "signal": "10.4K forks",
+      "velocity": "160.7K stars",
+      "signal": "10.5K forks",
       "url": "https://github.com/farion1231/cc-switch",
       "summary": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io"
     },
     {
-      "rank": 9,
+      "rank": 12,
       "title": "Graphify-Labs/graphify",
       "source": "GitHub",
       "category": "Agent skills",
       "score": 93,
-      "velocity": "159.7K stars",
+      "velocity": "160.1K stars",
       "signal": "15.4K forks",
       "url": "https://github.com/Graphify-Labs/graphify",
       "summary": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store."
     },
     {
-      "rank": 10,
+      "rank": 13,
       "title": "morluto/rea",
       "source": "GitHub",
       "category": "MCP",
       "score": 92,
-      "velocity": "496.2K stars",
-      "signal": "119.4K forks",
+      "velocity": "497K stars",
+      "signal": "119.5K forks",
       "url": "https://github.com/morluto/rea",
       "summary": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools"
     },
     {
-      "rank": 11,
+      "rank": 14,
       "title": "nextlevelbuilder/ui-ux-pro-max-skill",
       "source": "GitHub",
       "category": "Agent skills",
       "score": 92,
-      "velocity": "162.4K stars",
-      "signal": "17K forks",
+      "velocity": "162.8K stars",
+      "signal": "17.1K forks",
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "summary": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms."
     },
     {
-      "rank": 12,
+      "rank": 15,
       "title": "ai",
       "source": "npm",
       "category": "AI",
       "score": 92,
       "velocity": "50M/week",
-      "signal": "2026-12-03 to 2026-12-09",
+      "signal": "2026-12-04 to 2026-12-10",
       "url": "https://www.npmjs.com/package/ai",
       "summary": "50M downloads over the last available week."
     },
     {
-      "rank": 13,
+      "rank": 16,
       "title": "anomalyco/opencode",
       "source": "GitHub",
       "category": "AI agents",
       "score": 91,
-      "velocity": "232.4K stars",
+      "velocity": "232.6K stars",
       "signal": "31.9K forks",
       "url": "https://github.com/anomalyco/opencode",
       "summary": "The open source coding agent."
     },
     {
-      "rank": 14,
+      "rank": 17,
       "title": "NousResearch/hermes-agent",
       "source": "GitHub",
       "category": "AI agents",
       "score": 90,
-      "velocity": "270.5K stars",
-      "signal": "61.8K forks",
+      "velocity": "270.8K stars",
+      "signal": "61.9K forks",
       "url": "https://github.com/NousResearch/hermes-agent",
       "summary": "The agent that grows with you"
     },
     {
-      "rank": 15,
+      "rank": 18,
       "title": "tt-a1i/archify",
       "source": "GitHub",
       "category": "AI agents",
       "score": 90,
-      "velocity": "107.7K stars",
+      "velocity": "108.3K stars",
       "signal": "7.5K forks",
       "url": "https://github.com/tt-a1i/archify",
       "summary": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more."
     },
     {
-      "rank": 16,
+      "rank": 19,
       "title": "garrytan/gstack",
       "source": "GitHub",
       "category": "AI agents",
       "score": 89,
-      "velocity": "143.5K stars",
+      "velocity": "143.7K stars",
       "signal": "21.3K forks",
       "url": "https://github.com/garrytan/gstack",
       "summary": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents."
     },
     {
-      "rank": 17,
+      "rank": 20,
       "title": "@ai-sdk/openai",
       "source": "npm",
       "category": "AI",
       "score": 89,
-      "velocity": "25.8M/week",
-      "signal": "2026-12-03 to 2026-12-09",
+      "velocity": "26M/week",
+      "signal": "2026-12-05 to 2026-12-11",
       "url": "https://www.npmjs.com/package/%40ai-sdk%2Fopenai",
-      "summary": "25.8M downloads over the last available week."
+      "summary": "26M downloads over the last available week."
     },
     {
-      "rank": 18,
-      "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
-      "source": "Hacker News",
-      "category": "AI",
-      "score": 83,
-      "velocity": "319 comments",
-      "signal": "620 points",
-      "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
-      "summary": "HN story by toss1 with 319 comments."
-    },
-    {
-      "rank": 19,
+      "rank": 21,
       "title": "@temporalio/client",
       "source": "npm",
       "category": "Workflow automation",
       "score": 83,
-      "velocity": "7.6M/week",
-      "signal": "2026-12-03 to 2026-12-09",
+      "velocity": "7.5M/week",
+      "signal": "2026-12-05 to 2026-12-11",
       "url": "https://www.npmjs.com/package/%40temporalio%2Fclient",
-      "summary": "7.6M downloads over the last available week."
+      "summary": "7.5M downloads over the last available week."
     },
     {
-      "rank": 20,
+      "rank": 22,
       "title": "langgenius/dify",
       "source": "GitHub",
       "category": "Workflow automation",
       "score": 79,
-      "velocity": "162.8K stars",
+      "velocity": "162.9K stars",
       "signal": "25.8K forks",
       "url": "https://github.com/langgenius/dify",
       "summary": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack."
     },
     {
-      "rank": 21,
+      "rank": 23,
       "title": "langfuse",
       "source": "npm",
       "category": "AI evals",
       "score": 75,
       "velocity": "1.9M/week",
-      "signal": "2026-12-03 to 2026-12-09",
+      "signal": "2026-12-05 to 2026-12-11",
       "url": "https://www.npmjs.com/package/langfuse",
       "summary": "1.9M downloads over the last available week."
     },
     {
-      "rank": 22,
+      "rank": 24,
       "title": "mastra-ai/mastra",
       "source": "GitHub",
       "category": "AI evals",
       "score": 74,
-      "velocity": "30.1K stars",
+      "velocity": "30.2K stars",
       "signal": "3.2K forks",
       "url": "https://github.com/mastra-ai/mastra",
       "summary": "Mastra is the modern TypeScript framework for AI-powered applications and agents."
-    },
-    {
-      "rank": 23,
-      "title": "New Danish social network Theta reaches 86k users in two days",
-      "source": "Hacker News",
-      "category": "Developer tools",
-      "score": 73,
-      "velocity": "421 comments",
-      "signal": "941 points",
-      "url": "https://cphpost.dk/2026-12-08/news/round-up/new-danish-social-network-theta-reaches-86000-users-in-two-days/",
-      "summary": "HN story by qznc with 421 comments."
-    },
-    {
-      "rank": 24,
-      "title": "Is your son an open source AI hacker?",
-      "source": "Hacker News",
-      "category": "AI",
-      "score": 68,
-      "velocity": "100 comments",
-      "signal": "486 points",
-      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
-      "summary": "HN story by lxe with 100 comments."
     }
   ]
 }
