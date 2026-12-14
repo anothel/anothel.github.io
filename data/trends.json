@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-13",
-  "generatedAt": "2026-12-13T09:06:35.500Z",
+  "updated": "2026-12-14",
+  "generatedAt": "2026-12-14T09:31:14.142Z",
   "sources": [
     "Hacker News",
     "GitHub",
@@ -14,7 +14,7 @@
       "tracked": 4,
       "emitted": 4,
       "coverage": "4/4",
-      "updatedAt": "2026-12-13T09:06:35.500Z"
+      "updatedAt": "2026-12-14T09:31:14.142Z"
     },
     {
       "name": "GitHub",
@@ -23,7 +23,7 @@
       "tracked": 14,
       "emitted": 12,
       "coverage": "12/14",
-      "updatedAt": "2026-12-13T09:06:35.500Z"
+      "updatedAt": "2026-12-14T09:31:14.142Z"
     },
     {
       "name": "npm",
@@ -32,7 +32,7 @@
       "tracked": 15,
       "emitted": 8,
       "coverage": "8/15",
-      "updatedAt": "2026-12-13T09:06:35.500Z"
+      "updatedAt": "2026-12-14T09:31:14.142Z"
     }
   ],
   "items": [
@@ -42,8 +42,8 @@
       "source": "GitHub",
       "category": "Agent skills",
       "score": 96,
-      "velocity": "322K stars",
-      "signal": "47.1K forks",
+      "velocity": "322.6K stars",
+      "signal": "47.2K forks",
       "url": "https://github.com/affaan-m/ECC",
       "summary": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond."
     },
@@ -53,10 +53,10 @@
       "source": "npm",
       "category": "AI",
       "score": 96,
-      "velocity": "97.6M/week",
-      "signal": "2026-12-06 to 2026-12-12",
+      "velocity": "96.3M/week",
+      "signal": "2026-12-07 to 2026-12-13",
       "url": "https://www.npmjs.com/package/%40ai-sdk%2Fprovider",
-      "summary": "97.6M downloads over the last available week."
+      "summary": "96.3M downloads over the last available week."
     },
     {
       "rank": 3,
@@ -64,10 +64,10 @@
       "source": "npm",
       "category": "MCP",
       "score": 96,
-      "velocity": "101.7M/week",
-      "signal": "2026-12-06 to 2026-12-12",
+      "velocity": "102M/week",
+      "signal": "2026-12-07 to 2026-12-13",
       "url": "https://www.npmjs.com/package/%40modelcontextprotocol%2Fsdk",
-      "summary": "101.7M downloads over the last available week."
+      "summary": "102M downloads over the last available week."
     },
     {
       "rank": 4,
@@ -75,8 +75,8 @@
       "source": "GitHub",
       "category": "Agent skills",
       "score": 95,
-      "velocity": "207.6K stars",
-      "signal": "24.3K forks",
+      "velocity": "207.9K stars",
+      "signal": "24.4K forks",
       "url": "https://github.com/anthropics/skills",
       "summary": "Public repository for Agent Skills"
     },
@@ -87,7 +87,7 @@
       "category": "AI",
       "score": 95,
       "velocity": "84.5M/week",
-      "signal": "2026-12-06 to 2026-12-12",
+      "signal": "2026-12-07 to 2026-12-13",
       "url": "https://www.npmjs.com/package/%40anthropic-ai%2Fsdk",
       "summary": "84.5M downloads over the last available week."
     },
@@ -97,10 +97,10 @@
       "source": "npm",
       "category": "AI",
       "score": 94,
-      "velocity": "69.6M/week",
-      "signal": "2026-12-06 to 2026-12-12",
+      "velocity": "69.4M/week",
+      "signal": "2026-12-07 to 2026-12-13",
       "url": "https://www.npmjs.com/package/openai",
-      "summary": "69.6M downloads over the last available week."
+      "summary": "69.4M downloads over the last available week."
     },
     {
       "rank": 7,
@@ -108,7 +108,7 @@
       "source": "GitHub",
       "category": "Agent skills",
       "score": 93,
-      "velocity": "160.8K stars",
+      "velocity": "161.1K stars",
       "signal": "10.5K forks",
       "url": "https://github.com/farion1231/cc-switch",
       "summary": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io"
@@ -119,7 +119,7 @@
       "source": "GitHub",
       "category": "Agent skills",
       "score": 93,
-      "velocity": "160.4K stars",
+      "velocity": "160.7K stars",
       "signal": "15.5K forks",
       "url": "https://github.com/Graphify-Labs/graphify",
       "summary": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store."
@@ -130,8 +130,8 @@
       "source": "GitHub",
       "category": "MCP",
       "score": 92,
-      "velocity": "497.8K stars",
-      "signal": "119.6K forks",
+      "velocity": "498.9K stars",
+      "signal": "119.8K forks",
       "url": "https://github.com/morluto/rea",
       "summary": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools"
     },
@@ -141,8 +141,8 @@
       "source": "GitHub",
       "category": "Agent skills",
       "score": 92,
-      "velocity": "163.1K stars",
-      "signal": "17.1K forks",
+      "velocity": "163.5K stars",
+      "signal": "17.2K forks",
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "summary": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms."
     },
@@ -152,10 +152,10 @@
       "source": "npm",
       "category": "AI",
       "score": 92,
-      "velocity": "50.3M/week",
-      "signal": "2026-12-06 to 2026-12-12",
+      "velocity": "50.2M/week",
+      "signal": "2026-12-07 to 2026-12-13",
       "url": "https://www.npmjs.com/package/ai",
-      "summary": "50.3M downloads over the last available week."
+      "summary": "50.2M downloads over the last available week."
     },
     {
       "rank": 12,
@@ -163,8 +163,8 @@
       "source": "GitHub",
       "category": "AI agents",
       "score": 91,
-      "velocity": "232.7K stars",
-      "signal": "31.9K forks",
+      "velocity": "232.9K stars",
+      "signal": "32K forks",
       "url": "https://github.com/anomalyco/opencode",
       "summary": "The open source coding agent."
     },
@@ -174,8 +174,8 @@
       "source": "GitHub",
       "category": "AI agents",
       "score": 90,
-      "velocity": "271.3K stars",
-      "signal": "62.2K forks",
+      "velocity": "271.9K stars",
+      "signal": "62.5K forks",
       "url": "https://github.com/NousResearch/hermes-agent",
       "summary": "The agent that grows with you"
     },
@@ -185,8 +185,8 @@
       "source": "GitHub",
       "category": "AI agents",
       "score": 90,
-      "velocity": "109.2K stars",
-      "signal": "7.5K forks",
+      "velocity": "109.9K stars",
+      "signal": "7.6K forks",
       "url": "https://github.com/tt-a1i/archify",
       "summary": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more."
     },
@@ -196,7 +196,7 @@
       "source": "GitHub",
       "category": "AI agents",
       "score": 89,
-      "velocity": "143.8K stars",
+      "velocity": "143.9K stars",
       "signal": "21.4K forks",
       "url": "https://github.com/garrytan/gstack",
       "summary": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents."
@@ -207,21 +207,21 @@
       "source": "npm",
       "category": "AI",
       "score": 89,
-      "velocity": "26.3M/week",
-      "signal": "2026-12-06 to 2026-12-12",
+      "velocity": "26.4M/week",
+      "signal": "2026-12-07 to 2026-12-13",
       "url": "https://www.npmjs.com/package/%40ai-sdk%2Fopenai",
-      "summary": "26.3M downloads over the last available week."
+      "summary": "26.4M downloads over the last available week."
     },
     {
       "rank": 17,
-      "title": "Search smuggling: AI rigs its research to prove its point",
+      "title": "Young viewers are losing interest in AI-made content",
       "source": "Hacker News",
       "category": "AI",
-      "score": 86,
-      "velocity": "203 comments",
-      "signal": "729 points",
-      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
-      "summary": "HN story by LatentFox with 203 comments."
+      "score": 85,
+      "velocity": "591 comments",
+      "signal": "495 points",
+      "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+      "summary": "HN story by randycupertino with 591 comments."
     },
     {
       "rank": 18,
@@ -229,10 +229,10 @@
       "source": "npm",
       "category": "Workflow automation",
       "score": 83,
-      "velocity": "7.6M/week",
-      "signal": "2026-12-06 to 2026-12-12",
+      "velocity": "7.5M/week",
+      "signal": "2026-12-07 to 2026-12-13",
       "url": "https://www.npmjs.com/package/%40temporalio%2Fclient",
-      "summary": "7.6M downloads over the last available week."
+      "summary": "7.5M downloads over the last available week."
     },
     {
       "rank": 19,
@@ -247,17 +247,50 @@
     },
     {
       "rank": 20,
+      "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+      "source": "Hacker News",
+      "category": "AI",
+      "score": 77,
+      "velocity": "188 comments",
+      "signal": "593 points",
+      "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+      "summary": "HN story by xnx with 188 comments."
+    },
+    {
+      "rank": 21,
       "title": "langfuse",
       "source": "npm",
       "category": "AI evals",
-      "score": 75,
+      "score": 76,
       "velocity": "2M/week",
-      "signal": "2026-12-06 to 2026-12-12",
+      "signal": "2026-12-07 to 2026-12-13",
       "url": "https://www.npmjs.com/package/langfuse",
       "summary": "2M downloads over the last available week."
     },
     {
-      "rank": 21,
+      "rank": 22,
+      "title": "First steps on a new server",
+      "source": "Hacker News",
+      "category": "Developer tools",
+      "score": 75,
+      "velocity": "242 comments",
+      "signal": "526 points",
+      "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
+      "summary": "HN story by dalvrosa with 242 comments."
+    },
+    {
+      "rank": 23,
+      "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+      "source": "Hacker News",
+      "category": "Developer tools",
+      "score": 75,
+      "velocity": "228 comments",
+      "signal": "532 points",
+      "url": "https://gravitylinux.org/blog/m4-release/",
+      "summary": "HN story by ADevWithAnIdea with 228 comments."
+    },
+    {
+      "rank": 24,
       "title": "mastra-ai/mastra",
       "source": "GitHub",
       "category": "AI evals",
@@ -266,39 +299,6 @@
       "signal": "3.2K forks",
       "url": "https://github.com/mastra-ai/mastra",
       "summary": "Mastra is the modern TypeScript framework for AI-powered applications and agents."
-    },
-    {
-      "rank": 22,
-      "title": "Critical security update in Home Assistant 2026.12.2",
-      "source": "Hacker News",
-      "category": "Security",
-      "score": 53,
-      "velocity": "156 comments",
-      "signal": "227 points",
-      "url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
-      "summary": "HN story by coryalthoff with 156 comments."
-    },
-    {
-      "rank": 23,
-      "title": "How Diplomats See the World",
-      "source": "Hacker News",
-      "category": "Developer tools",
-      "score": 52,
-      "velocity": "183 comments",
-      "signal": "741 points",
-      "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
-      "summary": "HN story by jdjxicndkso with 183 comments."
-    },
-    {
-      "rank": 24,
-      "title": "The abc conjecture [pdf]",
-      "source": "Hacker News",
-      "category": "Developer tools",
-      "score": 52,
-      "velocity": "516 comments",
-      "signal": "552 points",
-      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
-      "summary": "HN story by asdfologist with 516 comments."
     }
   ]
 }
