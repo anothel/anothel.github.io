@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-15",
-  "generatedAt": "2026-12-15T15:25:23.756Z",
+  "updated": "2026-12-16",
+  "generatedAt": "2026-12-16T09:30:12.984Z",
   "sources": [
     "Hacker News",
     "GitHub",
@@ -14,7 +14,7 @@
       "tracked": 4,
       "emitted": 4,
       "coverage": "4/4",
-      "updatedAt": "2026-12-15T15:25:23.756Z"
+      "updatedAt": "2026-12-16T09:30:12.984Z"
     },
     {
       "name": "GitHub",
@@ -23,7 +23,7 @@
       "tracked": 14,
       "emitted": 12,
       "coverage": "12/14",
-      "updatedAt": "2026-12-15T15:25:23.756Z"
+      "updatedAt": "2026-12-16T09:30:12.984Z"
     },
     {
       "name": "npm",
@@ -32,7 +32,7 @@
       "tracked": 15,
       "emitted": 8,
       "coverage": "8/15",
-      "updatedAt": "2026-12-15T15:25:23.756Z"
+      "updatedAt": "2026-12-16T09:30:12.984Z"
     }
   ],
   "items": [
@@ -42,46 +42,35 @@
       "source": "Hacker News",
       "category": "Developer tools",
       "score": 100,
-      "velocity": "965 comments",
-      "signal": "2274 points",
+      "velocity": "998 comments",
+      "signal": "2338 points",
       "url": "https://api-docs.deepseek.com/zh-cn/updates/",
-      "summary": "HN story by dares2573 with 965 comments."
+      "summary": "HN story by dares2573 with 998 comments."
     },
     {
       "rank": 2,
-      "title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
+      "title": "Researcher releases iOS zero-day after no response from Apple",
       "source": "Hacker News",
       "category": "Developer tools",
       "score": 100,
-      "velocity": "273 comments",
-      "signal": "1734 points",
-      "url": "https://tadhglewis.dev/github-sponsors-not-paid/",
-      "summary": "HN story by tadhglewis with 273 comments."
+      "velocity": "1077 comments",
+      "signal": "2161 points",
+      "url": "https://github.com/lostfnm/hotd0g",
+      "summary": "HN story by edent with 1077 comments."
     },
     {
       "rank": 3,
-      "title": "Skydive",
-      "source": "Hacker News",
-      "category": "Developer tools",
-      "score": 100,
-      "velocity": "1338 comments",
-      "signal": "1562 points",
-      "url": "https://openai.com/index/meet-skydive/",
-      "summary": "HN story by amima with 1338 comments."
-    },
-    {
-      "rank": 4,
       "title": "affaan-m/ECC",
       "source": "GitHub",
       "category": "Agent skills",
       "score": 96,
-      "velocity": "323.2K stars",
+      "velocity": "323.7K stars",
       "signal": "47.3K forks",
       "url": "https://github.com/affaan-m/ECC",
       "summary": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond."
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "@ai-sdk/provider",
       "source": "npm",
       "category": "AI",
@@ -92,7 +81,7 @@
       "summary": "95.8M downloads over the last available week."
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "@modelcontextprotocol/sdk",
       "source": "npm",
       "category": "MCP",
@@ -103,18 +92,18 @@
       "summary": "102.6M downloads over the last available week."
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "anthropics/skills",
       "source": "GitHub",
       "category": "Agent skills",
       "score": 95,
-      "velocity": "208.3K stars",
+      "velocity": "208.6K stars",
       "signal": "24.4K forks",
       "url": "https://github.com/anthropics/skills",
       "summary": "Public repository for Agent Skills"
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "@anthropic-ai/sdk",
       "source": "npm",
       "category": "AI",
@@ -125,7 +114,7 @@
       "summary": "84.7M downloads over the last available week."
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "openai",
       "source": "npm",
       "category": "AI",
@@ -136,48 +125,59 @@
       "summary": "69.3M downloads over the last available week."
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "farion1231/cc-switch",
       "source": "GitHub",
       "category": "Agent skills",
       "score": 93,
-      "velocity": "161.5K stars",
+      "velocity": "161.8K stars",
       "signal": "10.5K forks",
       "url": "https://github.com/farion1231/cc-switch",
       "summary": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io"
     },
     {
-      "rank": 11,
+      "rank": 10,
       "title": "Graphify-Labs/graphify",
       "source": "GitHub",
       "category": "Agent skills",
       "score": 93,
-      "velocity": "161.2K stars",
+      "velocity": "161.5K stars",
       "signal": "15.6K forks",
       "url": "https://github.com/Graphify-Labs/graphify",
       "summary": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store."
     },
     {
-      "rank": 12,
+      "rank": 11,
       "title": "morluto/rea",
       "source": "GitHub",
       "category": "MCP",
       "score": 92,
-      "velocity": "500.2K stars",
-      "signal": "120K forks",
+      "velocity": "501.1K stars",
+      "signal": "120.1K forks",
       "url": "https://github.com/morluto/rea",
       "summary": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools"
     },
     {
-      "rank": 13,
+      "rank": 12,
       "title": "nextlevelbuilder/ui-ux-pro-max-skill",
       "source": "GitHub",
       "category": "Agent skills",
       "score": 92,
-      "velocity": "164K stars",
+      "velocity": "164.3K stars",
       "signal": "17.2K forks",
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "summary": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms."
+    },
+    {
+      "rank": 13,
+      "title": "We call upon Congress to protect open source and open-weight A.I.",
+      "source": "Hacker News",
+      "category": "Developer tools",
+      "score": 92,
+      "velocity": "269 comments",
+      "signal": "780 points",
+      "url": "https://openintelligence.foundation/protect-open-models/",
+      "summary": "HN story by blueSky1989 with 269 comments."
     },
     {
       "rank": 14,
@@ -196,8 +196,8 @@
       "source": "GitHub",
       "category": "AI agents",
       "score": 91,
-      "velocity": "233.3K stars",
-      "signal": "32K forks",
+      "velocity": "233.4K stars",
+      "signal": "32.1K forks",
       "url": "https://github.com/anomalyco/opencode",
       "summary": "The open source coding agent."
     },
@@ -207,8 +207,8 @@
       "source": "GitHub",
       "category": "AI agents",
       "score": 90,
-      "velocity": "272.7K stars",
-      "signal": "62.5K forks",
+      "velocity": "273.3K stars",
+      "signal": "62.6K forks",
       "url": "https://github.com/NousResearch/hermes-agent",
       "summary": "The agent that grows with you"
     },
@@ -218,7 +218,7 @@
       "source": "GitHub",
       "category": "AI agents",
       "score": 90,
-      "velocity": "110.7K stars",
+      "velocity": "111.2K stars",
       "signal": "7.6K forks",
       "url": "https://github.com/tt-a1i/archify",
       "summary": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more."
@@ -229,7 +229,7 @@
       "source": "GitHub",
       "category": "AI agents",
       "score": 89,
-      "velocity": "144.1K stars",
+      "velocity": "144.3K stars",
       "signal": "21.4K forks",
       "url": "https://github.com/garrytan/gstack",
       "summary": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents."
@@ -258,28 +258,17 @@
     },
     {
       "rank": 21,
-      "title": "Gemini Agent",
-      "source": "Hacker News",
-      "category": "AI",
-      "score": 81,
-      "velocity": "293 comments",
-      "signal": "595 points",
-      "url": "https://gemini.google/overview/agent/",
-      "summary": "HN story by asdfologist with 293 comments."
-    },
-    {
-      "rank": 22,
       "title": "langgenius/dify",
       "source": "GitHub",
       "category": "Workflow automation",
       "score": 79,
       "velocity": "163.1K stars",
-      "signal": "25.8K forks",
+      "signal": "25.9K forks",
       "url": "https://github.com/langgenius/dify",
       "summary": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack."
     },
     {
-      "rank": 23,
+      "rank": 22,
       "title": "langfuse",
       "source": "npm",
       "category": "AI evals",
@@ -290,7 +279,7 @@
       "summary": "2M downloads over the last available week."
     },
     {
-      "rank": 24,
+      "rank": 23,
       "title": "mastra-ai/mastra",
       "source": "GitHub",
       "category": "AI evals",
@@ -299,6 +288,17 @@
       "signal": "3.2K forks",
       "url": "https://github.com/mastra-ai/mastra",
       "summary": "Mastra is the modern TypeScript framework for AI-powered applications and agents."
+    },
+    {
+      "rank": 24,
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "source": "Hacker News",
+      "category": "AI",
+      "score": 72,
+      "velocity": "437 comments",
+      "signal": "919 points",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "summary": "HN story by bigwheels with 437 comments."
     }
   ]
 }

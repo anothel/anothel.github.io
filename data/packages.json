@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-15",
-  "generatedAt": "2026-12-15T15:25:23.785Z",
+  "updated": "2026-12-16",
+  "generatedAt": "2026-12-16T09:30:13.009Z",
   "sourceMeta": {
     "name": "npm",
     "status": "ok",
@@ -8,7 +8,7 @@
     "tracked": 24,
     "emitted": 24,
     "coverage": "24/24",
-    "updatedAt": "2026-12-15T15:25:23.785Z"
+    "updatedAt": "2026-12-16T09:30:13.009Z"
   },
   "packages": [
     {
