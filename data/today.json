@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-24",
-  "generatedAt": "2026-12-24T01:27:47.691Z",
+  "updated": "2026-12-25",
+  "generatedAt": "2026-12-25T01:19:25.403Z",
   "sourceMeta": {
     "name": "generated",
     "status": "ok",
     "count": 13,
-    "updatedAt": "2026-12-24T01:27:47.691Z"
+    "updatedAt": "2026-12-25T01:19:25.403Z"
   },
   "sections": [
     {
@@ -22,12 +22,12 @@
           "module": "Trends",
           "origin": "GitHub",
           "category": "Agent skills",
-          "metric": "327.5K stars",
-          "reason": "327.5K stars cumulative; growth not measured. Agent skills reference for reusable tool instructions.",
+          "metric": "328.2K stars",
+          "reason": "328.2K stars cumulative; growth not measured. Agent skills reference for reusable tool instructions.",
           "scoreReasons": [
-            "327.5K stars cumulative; growth not measured. Agent skills reference for reusable tool instructions.",
-            "327.5K stars cumulative; growth not measured",
-            "327.5K stars / 47.8K forks"
+            "328.2K stars cumulative; growth not measured. Agent skills reference for reusable tool instructions.",
+            "328.2K stars cumulative; growth not measured",
+            "328.2K stars / 47.8K forks"
           ],
           "action": "Read the skill instructions and required tool access before installing.",
           "url": "https://github.com/affaan-m/ECC",
@@ -39,7 +39,7 @@
           ],
           "sourceContext": "",
           "canonicalKey": "url:https://github.com/affaan-m/ecc",
-          "updated": "2026-12-24"
+          "updated": "2026-12-25"
         },
         {
           "schemaVersion": 2,
@@ -50,16 +50,16 @@
           "module": "Repos",
           "origin": "GitHub",
           "category": "Workflow automation",
-          "metric": "215.1K stars",
-          "reason": "215.1K stars cumulative; growth not measured. Workflow automation signal connected to agent-style work.",
+          "metric": "215.4K stars",
+          "reason": "215.4K stars cumulative; growth not measured. Workflow automation signal connected to agent-style work.",
           "scoreReasons": [
-            "215.1K stars cumulative; growth not measured. Workflow automation signal connected to agent-style work.",
-            "215.1K stars cumulative; growth not measured",
+            "215.4K stars cumulative; growth not measured. Workflow automation signal connected to agent-style work.",
+            "215.4K stars cumulative; growth not measured",
             "workflow automation"
           ],
           "action": "Check retry, scheduling, and failure-recovery support for your workflow.",
           "url": "https://github.com/n8n-io/n8n",
-          "rawScore": 215145,
+          "rawScore": 215426,
           "qualityScore": 92,
           "score": 83,
           "sources": [
@@ -67,7 +67,7 @@
           ],
           "sourceContext": "",
           "canonicalKey": "url:https://github.com/n8n-io/n8n",
-          "updated": "2026-12-24"
+          "updated": "2026-12-25"
         },
         {
           "schemaVersion": 2,
@@ -78,12 +78,12 @@
           "module": "Trends",
           "origin": "npm",
           "category": "MCP",
-          "metric": "102M/week",
-          "reason": "102M/week downloads; change not measured. MCP infrastructure worth tracking for agent workflows.",
+          "metric": "103.1M/week",
+          "reason": "103.1M/week downloads; change not measured. MCP infrastructure worth tracking for agent workflows.",
           "scoreReasons": [
-            "102M/week downloads; change not measured. MCP infrastructure worth tracking for agent workflows.",
-            "102M/week downloads; change not measured",
-            "102M/week / 2026-12-16 to 2026-12-22"
+            "103.1M/week downloads; change not measured. MCP infrastructure worth tracking for agent workflows.",
+            "103.1M/week downloads; change not measured",
+            "103.1M/week / 2026-12-17 to 2026-12-23"
           ],
           "action": "Check integration requirements and tool permissions before trying it.",
           "url": "https://www.npmjs.com/package/%40modelcontextprotocol%2Fsdk",
@@ -95,7 +95,7 @@
           ],
           "sourceContext": "",
           "canonicalKey": "url:https://www.npmjs.com/package/%40modelcontextprotocol%2fsdk",
-          "updated": "2026-12-24"
+          "updated": "2026-12-25"
         }
       ]
     },
@@ -113,24 +113,24 @@
           "module": "Trends",
           "origin": "npm",
           "category": "Workflow automation",
-          "metric": "7.6M/week",
-          "reason": "7.6M/week downloads; change not measured. Workflow automation signal connected to agent-style work.",
+          "metric": "7.5M/week",
+          "reason": "7.5M/week downloads; change not measured. Workflow automation signal connected to agent-style work.",
           "scoreReasons": [
-            "7.6M/week downloads; change not measured. Workflow automation signal connected to agent-style work.",
-            "7.6M/week downloads; change not measured",
-            "7.6M/week / 2026-12-16 to 2026-12-22"
+            "7.5M/week downloads; change not measured. Workflow automation signal connected to agent-style work.",
+            "7.5M/week downloads; change not measured",
+            "7.5M/week / 2026-12-17 to 2026-12-23"
           ],
           "action": "Check retry, scheduling, and failure-recovery support for your workflow.",
           "url": "https://www.npmjs.com/package/%40temporalio%2Fclient",
-          "rawScore": 83,
-          "qualityScore": 84,
-          "score": 83,
+          "rawScore": 82,
+          "qualityScore": 83,
+          "score": 82,
           "sources": [
             "Trends"
           ],
           "sourceContext": "",
           "canonicalKey": "url:https://www.npmjs.com/package/%40temporalio%2fclient",
-          "updated": "2026-12-24"
+          "updated": "2026-12-25"
         },
         {
           "schemaVersion": 2,
@@ -141,12 +141,12 @@
           "module": "Trends",
           "origin": "GitHub",
           "category": "Agent skills",
-          "metric": "211.3K stars",
-          "reason": "211.3K stars cumulative; growth not measured. Agent skills reference for reusable tool instructions.",
+          "metric": "211.9K stars",
+          "reason": "211.9K stars cumulative; growth not measured. Agent skills reference for reusable tool instructions.",
           "scoreReasons": [
-            "211.3K stars cumulative; growth not measured. Agent skills reference for reusable tool instructions.",
-            "211.3K stars cumulative; growth not measured",
-            "211.3K stars / 24.7K forks"
+            "211.9K stars cumulative; growth not measured. Agent skills reference for reusable tool instructions.",
+            "211.9K stars cumulative; growth not measured",
+            "211.9K stars / 24.7K forks"
           ],
           "action": "Read the skill instructions and required tool access before installing.",
           "url": "https://github.com/anthropics/skills",
@@ -158,7 +158,7 @@
           ],
           "sourceContext": "",
           "canonicalKey": "url:https://github.com/anthropics/skills",
-          "updated": "2026-12-24"
+          "updated": "2026-12-25"
         },
         {
           "schemaVersion": 2,
@@ -169,16 +169,16 @@
           "module": "Repos",
           "origin": "GitHub",
           "category": "Agent skills",
-          "metric": "356.2K stars",
-          "reason": "356.2K stars cumulative; growth not measured. Agent skills reference for reusable tool instructions.",
+          "metric": "356.9K stars",
+          "reason": "356.9K stars cumulative; growth not measured. Agent skills reference for reusable tool instructions.",
           "scoreReasons": [
-            "356.2K stars cumulative; growth not measured. Agent skills reference for reusable tool instructions.",
-            "356.2K stars cumulative; growth not measured",
+            "356.9K stars cumulative; growth not measured. Agent skills reference for reusable tool instructions.",
+            "356.9K stars cumulative; growth not measured",
             "engineering workflow skills"
           ],
           "action": "Read the skill instructions and required tool access before installing.",
           "url": "https://github.com/mattpocock/skills",
-          "rawScore": 356232,
+          "rawScore": 356938,
           "qualityScore": 96,
           "score": 85,
           "sources": [
@@ -186,7 +186,7 @@
           ],
           "sourceContext": "",
           "canonicalKey": "url:https://github.com/mattpocock/skills",
-          "updated": "2026-12-24"
+          "updated": "2026-12-25"
         },
         {
           "schemaVersion": 2,
@@ -197,16 +197,16 @@
           "module": "Packages",
           "origin": "npm",
           "category": "AI agents",
-          "metric": "8.8M/week",
-          "reason": "8.8M/week downloads; change not measured. Coding-agent ecosystem signal with practical workflow value.",
+          "metric": "8.7M/week",
+          "reason": "8.7M/week downloads; change not measured. Coding-agent ecosystem signal with practical workflow value.",
           "scoreReasons": [
-            "8.8M/week downloads; change not measured. Coding-agent ecosystem signal with practical workflow value.",
-            "8.8M/week downloads; change not measured",
+            "8.7M/week downloads; change not measured. Coding-agent ecosystem signal with practical workflow value.",
+            "8.7M/week downloads; change not measured",
             "LangChain core primitives"
           ],
           "action": "Check runtime requirements and repository access before a small trial.",
           "url": "https://www.npmjs.com/package/%40langchain%2Fcore",
-          "rawScore": 8780214,
+          "rawScore": 8669055,
           "qualityScore": 86,
           "score": 69,
           "sources": [
@@ -214,7 +214,7 @@
           ],
           "sourceContext": "",
           "canonicalKey": "url:https://www.npmjs.com/package/%40langchain%2fcore",
-          "updated": "2026-12-24"
+          "updated": "2026-12-25"
         },
         {
           "schemaVersion": 2,
@@ -225,12 +225,12 @@
           "module": "Trends",
           "origin": "GitHub",
           "category": "Agent skills",
-          "metric": "163.5K stars",
-          "reason": "163.5K stars cumulative; growth not measured. Agent skills reference for reusable tool instructions.",
+          "metric": "163.8K stars",
+          "reason": "163.8K stars cumulative; growth not measured. Agent skills reference for reusable tool instructions.",
           "scoreReasons": [
-            "163.5K stars cumulative; growth not measured. Agent skills reference for reusable tool instructions.",
-            "163.5K stars cumulative; growth not measured",
-            "163.5K stars / 10.6K forks"
+            "163.8K stars cumulative; growth not measured. Agent skills reference for reusable tool instructions.",
+            "163.8K stars cumulative; growth not measured",
+            "163.8K stars / 10.6K forks"
           ],
           "action": "Read the skill instructions and required tool access before installing.",
           "url": "https://github.com/farion1231/cc-switch",
@@ -242,7 +242,7 @@
           ],
           "sourceContext": "",
           "canonicalKey": "url:https://github.com/farion1231/cc-switch",
-          "updated": "2026-12-24"
+          "updated": "2026-12-25"
         },
         {
           "schemaVersion": 2,
@@ -253,16 +253,16 @@
           "module": "Repos",
           "origin": "GitHub",
           "category": "MCP",
-          "metric": "99.5K stars",
-          "reason": "99.5K stars cumulative; growth not measured. MCP infrastructure worth tracking for agent workflows.",
+          "metric": "99.6K stars",
+          "reason": "99.6K stars cumulative; growth not measured. MCP infrastructure worth tracking for agent workflows.",
           "scoreReasons": [
-            "99.5K stars cumulative; growth not measured. MCP infrastructure worth tracking for agent workflows.",
-            "99.5K stars cumulative; growth not measured",
+            "99.6K stars cumulative; growth not measured. MCP infrastructure worth tracking for agent workflows.",
+            "99.6K stars cumulative; growth not measured",
             "curated MCP server directory"
           ],
           "action": "Check integration requirements and tool permissions before trying it.",
           "url": "https://github.com/punkpeye/awesome-mcp-servers",
-          "rawScore": 99529,
+          "rawScore": 99561,
           "qualityScore": 86,
           "score": 79,
           "sources": [
@@ -270,7 +270,7 @@
           ],
           "sourceContext": "",
           "canonicalKey": "url:https://github.com/punkpeye/awesome-mcp-servers",
-          "updated": "2026-12-24"
+          "updated": "2026-12-25"
         }
       ]
     },
@@ -305,7 +305,7 @@
           ],
           "sourceContext": "",
           "canonicalKey": "url:https://agentskills.io",
-          "updated": "2026-12-24"
+          "updated": "2026-12-25"
         },
         {
           "schemaVersion": 2,
@@ -333,7 +333,7 @@
           ],
           "sourceContext": "",
           "canonicalKey": "url:https://docs.claude.com/en/docs/agents-and-tools/skills/overview",
-          "updated": "2026-12-24"
+          "updated": "2026-12-25"
         },
         {
           "schemaVersion": 2,
@@ -361,7 +361,7 @@
           ],
           "sourceContext": "",
           "canonicalKey": "url:https://support.claude.com/en/articles/11144907-what-are-skills",
-          "updated": "2026-12-24"
+          "updated": "2026-12-25"
         },
         {
           "schemaVersion": 2,
@@ -389,7 +389,7 @@
           ],
           "sourceContext": "",
           "canonicalKey": "url:https://github.com/aider-ai/aider",
-          "updated": "2026-12-24"
+          "updated": "2026-12-25"
         }
       ]
     }
